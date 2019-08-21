@@ -35,4 +35,6 @@ Al cargarlo aparece el valor binario 1010_1010 en los LEDs. OK!
 
 Vamos a usar el analizador lógico para visualizar algunas señales del procesador, y entender bien el core y lo que está ocurriendo. El core original el proyecto Z0mbie sí funciona correctamente, por lo que debe haber alguna errata al pasarlo a Icestudio
 
+Estoy tomando medidas... pero hay algo extraño al arrancar. Parece que la inicialización no se hace bien...
 
+He vuelto a la versión V7, en la que se envía la secuencia 0xF0 y 0x0F. Aquí funciona.. Voy a partir de ella para volver a integrarla en Icestudio y seguir con las pruebas...
