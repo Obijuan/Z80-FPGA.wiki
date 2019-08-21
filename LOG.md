@@ -33,3 +33,6 @@ halt
 ```
 Al cargarlo aparece el valor binario 1010_1010 en los LEDs. OK!
 
+Vamos a usar el analizador lógico para visualizar algunas señales del procesador, y entender bien el core y lo que está ocurriendo. El core original el proyecto Z0mbie sí funciona correctamente, por lo que debe haber alguna errata al pasarlo a Icestudio
+
+
