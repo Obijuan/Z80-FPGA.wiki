@@ -31,3 +31,5 @@ ld a, 0xAA
 out (0x40), a
 halt
 ```
+Al cargarlo aparece el valor binario 1010_1010 en los LEDs. OK!
+
