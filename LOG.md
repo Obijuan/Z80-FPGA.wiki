@@ -54,4 +54,4 @@ He vuelto a la versión V7, en la que se envía la secuencia 0xF0 y 0x0F. Aquí 
 @0000022E E5 CD 0A 02 F1 18 E6 C9
 ```
 
-Este mismo fichero lo voy a probar en la versión actual de icestudio.
+Este mismo fichero lo voy a probar en la versión actual de icestudio... Lo renombro a rom.list y lo cargo con icestudio....  ok... NO FUNCIONA!!! ok... Vuelvo para atrás a ver dónde está el problema....
