@@ -132,3 +132,6 @@ Este programa debería sacar por los LEDs el número 3B:  00111011
 
 ups... me saca FF.... en la versión V12 hay algo que tampoco va bien...
 
+Voy a seguir avanzando. De momento la lectura de variables de memoria funciona (direccionamiento directo)
+
+
