@@ -37,4 +37,21 @@ Vamos a usar el analizador lógico para visualizar algunas señales del procesad
 
 Estoy tomando medidas... pero hay algo extraño al arrancar. Parece que la inicialización no se hace bien...
 
-He vuelto a la versión V7, en la que se envía la secuencia 0xF0 y 0x0F. Aquí funciona.. Voy a partir de ella para volver a integrarla en Icestudio y seguir con las pruebas...
+He vuelto a la versión V7, en la que se envía la secuencia 0xF0 y 0x0F. Aquí funciona.. Voy a partir de ella para volver a integrarla en Icestudio y seguir con las pruebas... El firmaware que estoy usando lo dejo "congelado". El fichero de memoria es el siguiente:
+
+```
+@00000000 C3 00 01
+@00000008 ED 4D
+@00000010 ED 4D
+@00000018 ED 4D
+@00000020 ED 4D
+@00000028 ED 4D
+@00000030 ED 4D
+@00000038 ED 4D
+@00000100 31 FF 9F CD 35 02 CD 1B 02 C3 04 02
+@00000200 3E 02 CF C9 3E 00 CF 76 18 FD 11 00 00 21 02 00 39 7B 96 7A 23 9E D0
+@00000217 00 13 18 F2 3E 0F D3 40 21 FF FF E5 CD 0A 02 F1 3E F0 D3 40 21 FF FF
+@0000022E E5 CD 0A 02 F1 18 E6 C9
+```
+
+Este mismo fichero lo voy a probar en la versión actual de icestudio.
