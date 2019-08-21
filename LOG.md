@@ -54,4 +54,11 @@ He vuelto a la versión V7, en la que se envía la secuencia 0xF0 y 0x0F. Aquí 
 @0000022E E5 CD 0A 02 F1 18 E6 C9
 ```
 
-Este mismo fichero lo voy a probar en la versión actual de icestudio... Lo renombro a rom.list y lo cargo con icestudio....  ok... NO FUNCIONA!!! ok... Vuelvo para atrás a ver dónde está el problema....
+Este mismo fichero lo voy a probar en la versión actual de icestudio... Lo renombro a rom.list y lo cargo con icestudio....  ok... NO funciona!!! ok... Vuelvo para atrás a ver dónde está el problema....
+
+¡¡He encontrado un bug!! la **lógica de selección** de la ram y la rom es incorrecta. Yo estaba pensando que era lógica positiva, pero es **negativa**. He añadido dos puertas inversoras y ahora el rom.list anterior funciona!
+
+Las buenas noticias son que ese programa usa la pila y llamadas a procedimiento. Ahora la RAM funciona... sin embargo con el programa que hace 2 outs no va. Parece que hay otro bugs....  Voy a seguir indagando
+
+
+
