@@ -62,5 +62,24 @@ Las buenas noticias son que ese programa usa la pila y llamadas a procedimiento.
 
 Pruebo con el programa original de sacar 0xAA por los puertos y tiene el mismo problema anerior de que tarda mucho activarse halt. Demasiados ciclos.. Así que vuelvo hacia atrás. Voy a probar con la versión V12 que es la última en C, y que usa Icestudio. Voy a probar diferentes programas de ejemplo sencillos
 
+```
+            .module crt0
+            .area	_HEADER (ABS)
+
+            ;; Reset vector
+            .org 	0
+init:
+            ld	a,#0x55
+            out	(0x40),a
+            halt
+```
+
+Este funciona correctamente, usando el SDCC. El código máquina es:
+
+```
+@00000000 3E 55 D3 40 76
+```
+
+Ahora pruebo con direccioamiento directo, a ver qué pasa...
 
 
