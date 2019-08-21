@@ -60,5 +60,7 @@ Este mismo fichero lo voy a probar en la versión actual de icestudio... Lo reno
 
 Las buenas noticias son que ese programa usa la pila y llamadas a procedimiento. Ahora la RAM funciona... sin embargo con el programa que hace 2 outs no va. Parece que hay otro bugs....  Voy a seguir indagando
 
+Pruebo con el programa original de sacar 0xAA por los puertos y tiene el mismo problema anerior de que tarda mucho activarse halt. Demasiados ciclos.. Así que vuelvo hacia atrás. Voy a probar con la versión V12 que es la última en C, y que usa Icestudio. Voy a probar diferentes programas de ejemplo sencillos
+
 
 
