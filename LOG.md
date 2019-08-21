@@ -82,4 +82,19 @@ Este funciona correctamente, usando el SDCC. El código máquina es:
 
 Ahora pruebo con direccioamiento directo, a ver qué pasa...
 
+```
+            .module crt0
+            .area	_HEADER (ABS)
+
+            ;; Reset vector
+            .org 	0
+init:
+            ld	a, (0x0000)
+            out	(0x40),a
+            halt
+
+            .area _DATA
+```
+
+Y efectivamente sale 3A por los LEDs... Voy a probar el mismo código máquina en la última versión de github...
 
