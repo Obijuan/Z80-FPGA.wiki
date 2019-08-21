@@ -96,5 +96,12 @@ init:
             .area _DATA
 ```
 
-Y efectivamente sale 3A por los LEDs... Voy a probar el mismo código máquina en la última versión de github...
+El código máquina es:
+
+```
+@00000000 3A 00 00 D3 40 76
+```
+
+Y efectivamente sale 3A por los LEDs... Voy a probar el mismo código máquina en la última versión de github... Joder... sí que funciona.... Y los códigos máquinas generados son los mismos...
+
 
