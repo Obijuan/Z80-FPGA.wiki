@@ -104,4 +104,31 @@ El código máquina es:
 
 Y efectivamente sale 3A por los LEDs... Voy a probar el mismo código máquina en la última versión de github... Joder... sí que funciona.... Y los códigos máquinas generados son los mismos...
 
+Pruebo con otro programa:
+
+```
+            .module crt0
+            .area	_HEADER (ABS)
+
+            ;; Reset vector
+            .org 	0
+init:
+            ld	a, (0x0000)
+            out	(0x40),a
+            inc a
+            out (0x40),a
+            halt
+
+            .area _DATA
+```
+
+El código máquina es:
+
+```
+@00000000 3A 00 00 D3 40 3C D3 40 76
+```
+
+Este programa debería sacar por los LEDs el número 3B:  00111011
+
+ups... me saca FF.... en la versión V12 hay algo que tampoco va bien...
 
