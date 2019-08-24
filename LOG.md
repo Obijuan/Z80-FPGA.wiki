@@ -134,4 +134,9 @@ ups... me saca FF.... en la versión V12 hay algo que tampoco va bien...
 
 Voy a seguir avanzando. De momento la lectura de variables de memoria funciona (direccionamiento directo)
 
+## Sábado, 24 de Agosto de 2019
+
+He hecho dos releases, la v1.0.0 y la v1.1.0. Ambas tienen los mismo elementos: 8KB ROM, 8KB RAM y un puerto de salida conectado a los LEDs. En la V1.0.0 se mantiene la estructura del proyecto Z0mb1e, pero en la V1.1.0 se han hecho cambios para que sea más fácil de entender: paso a lógica positiva, reorganización de los bloques, etc... Pero esencialmente son similares
+
+
 
