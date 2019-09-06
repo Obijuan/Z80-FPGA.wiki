@@ -169,8 +169,8 @@ La disposición original es:
 
 Yo tengo 16KB. Mi mapa de memoria será el siguiente:
 * ROM: 0x0000 - 0x0800 (2K)
-* Variables: 0x0800
-* Pila: 0x1FFF
+* Variables: 0x0800-0x0F00
+* Pila: 0x3FFF
 
 
 
