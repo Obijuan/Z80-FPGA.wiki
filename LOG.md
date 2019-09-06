@@ -142,7 +142,7 @@ He hecho dos releases, la v1.0.0 y la v1.1.0. Ambas tienen los mismo elementos: 
 
 El proyecto ha avanzado mucho. Vamos por la release V1.3.0, que tiene una RAM/ROM de 16KB (Direcciones 0x0000 - 0x4000), una uart mapeada, un puerto de salida, uno de entrada que permite leer el pulsador SW2 y lo más importante: carga del firmware a través de un bootloader hardware
 
-He detectado los siguientes problemas:
+He detectado los siguientes **problemas**:
 
 - [ ] El auto-reset a través del DTR no se hace bien algunas veces. Al no funcionar no entra en modo bootloader y no carga
 - [ ] Al arrancar un terminal, el DTR se activa y entra en modo bootloader. Solución: Bien usar el RTS (hay que comprobar si se activa automáticamente) o bien implementar un timeout
