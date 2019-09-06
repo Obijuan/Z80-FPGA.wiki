@@ -151,5 +151,7 @@ He detectado los siguientes **problemas**:
 
 Como primer paso para detectar el problema del reset voy a ver si es debido al cargador (que no baje la señal el tiempo suficiente o cualquier otra cosa). Es problema del software o del hardware?
 
+No consigo reproducir el bug del reset. Ocurre tan aleatoriamente que es difícil...
+
 
 
