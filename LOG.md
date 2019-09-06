@@ -176,4 +176,12 @@ Lo he cambiado en el código. Empieza ejecutando la rutina INIT. He hecho que se
 
 Voy poco a poco. Al arrancar ya consigo que envíe el CRLF inicial :-)
 
+uuuueeeee ya me envía cadenas! Puedo ver la primera cadena que envía el intérprete:
+
+```
+Z80 TINY BASIC 2.0g
+```
+
+Madre mía, qué épico es esto!!!!!!!
+
 
