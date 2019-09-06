@@ -253,3 +253,5 @@ OK
 >
 
 ```
+
+Estoy depurando pero no llego a ninguna conclusión. He visto el lugar donde aparentemente se hace una llamada a una subrutina de la que nunca retorna. Anteriormente he encontrado otro punto donde hace algo raro. Estos bugs extraños me hacen dudar de si en el micro he cometido algún error al intergrarlo. ¿Todas las instrucciones funcionan como deberían? Necesitaría algún programa de test. Puedo hacer la prueba de ejecutar el TinyBasic en el antiguo Z80, el que tiene los ficheros en verilog, sólo para ver qué ocurre....
