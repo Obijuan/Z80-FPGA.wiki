@@ -292,7 +292,7 @@ El problema de este simulador es que no funciona con el ensamblador de gnu. El q
 
 Del simulador he encontardo poca informació. Pero lo más importante es que con el comando ? sale la ayuda. Con eso podría ir tirando...
 
-
+En este web he encontrado un poquito de información: http://wiki.joanillo.org/index.php/Home-Built_Z-80_Computer
 
 
 
