@@ -153,9 +153,15 @@ Como primer paso para detectar el problema del reset voy a ver si es debido al c
 
 No consigo reproducir el bug del reset. Ocurre tan aleatoriamente que es difícil... Voy a hacer más programas de prueba del z80, a ver si mientras desarrollo consigo reproducirlo
 
+### TinyBasic
+
 Me he liado a programar... antes de abordar los bugs voy a probar otra cosa: a ejecutar un programa más complejo, para verificar que el Z80 está bien
 
 Voy a intentar poner en marcha el Tiny Basic que tiene jotego en su github: https://github.com/jotego/jtframe/tree/master/asm/z80
+
+Antes de modificar nada, vamos a analizarlo. Generamos el ejecutable con make. Aparecen dos ficheros: Basic.bin y Basic.lst. Analizando este último vemos que comienza en la dirección 0x0000 (claro) y termina en la 0x075C, es decir, que su **tamaño es MENOR a 2K**
+
+
 
 
 
