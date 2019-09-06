@@ -184,5 +184,12 @@ Z80 TINY BASIC 2.0g
 
 Madre mía, qué épico es esto!!!!!!!
 
-Llego hasta la etiqueta **RSTART**: aquí es donde realmente empieza el intérprete
+Llego hasta la etiqueta **RSTART**: aquí es donde realmente empieza el intérprete. Los mensajes que salen hasta aquí son:
+
+```
+Z80 TINY BASIC 2.0g
+PORTED BY DOUG GABBARD, 2017
+OK
+
+```
 
