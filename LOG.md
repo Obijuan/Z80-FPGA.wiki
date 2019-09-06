@@ -153,5 +153,8 @@ Como primer paso para detectar el problema del reset voy a ver si es debido al c
 
 No consigo reproducir el bug del reset. Ocurre tan aleatoriamente que es difícil... Voy a hacer más programas de prueba del z80, a ver si mientras desarrollo consigo reproducirlo
 
+Me he liado a programar... antes de abordar los bugs voy a probar otra cosa: a ejecutar un programa más complejo, para verificar que el Z80 está bien
+
+
 
 
