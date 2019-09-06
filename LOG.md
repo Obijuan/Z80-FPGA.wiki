@@ -172,7 +172,7 @@ Yo tengo 16KB. Mi mapa de memoria será el siguiente:
 * Variables: 0x0800-0x0F00
 * Pila: 0x3FFF
 
-
+Lo he cambiado en el código. Lo ensamblo
 
 
 
