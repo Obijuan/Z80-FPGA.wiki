@@ -294,5 +294,5 @@ Del simulador he encontardo poca informació. Pero lo más importante es que con
 
 En este web he encontrado un poquito de información: http://wiki.joanillo.org/index.php/Home-Built_Z-80_Computer
 
-
+Hay un tio que usa fuse-emulator (es para espectrum). Al fin y al cabo es un z80....
 
