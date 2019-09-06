@@ -144,5 +144,10 @@ El proyecto ha avanzado mucho. Vamos por la release V1.3.0, que tiene una RAM/RO
 
 He detectado los siguientes problemas:
 
-[ ] ddddd
+- [ ] El auto-reset a través del DTR no se hace bien algunas veces. Al no funcionar no entra en modo bootloader y no carga
+- [ ] Al arrancar un terminal, el DTR se activa y entra en modo bootloader. Solución: Bien usar el RTS (hay que comprobar si se activa automáticamente) o bien implementar un timeout
+- [ ] Si entra en el modo bootloader porque se activa el DTR por la razón que sea, hay que hacer reset manual para salir. Solución: Implementar un timeout
+- [ ] El cargador python no tiene feedback de lo que está pasando. Solución: usar las otras líneas de control para codificar los estados de Reset ok (modo bootloader on) y carga finalizada
+
+
 
