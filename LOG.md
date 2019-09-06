@@ -223,3 +223,33 @@ OK
 
 ```
 
+Los comandos escritos de manera aislada están funcionando, pero NO la parte de almacenamiento del propio programa. Tengo que revisar qué está pasando... pero... madre mía... es una pasada!!!!
+
+```
+Z80 TINY BASIC 2.0g
+PORTED BY DOUG GABBARD, 2017
+OK
+>LIST
+
+OK
+>PRINT "HOLA"
+
+OK
+>LET A=100
+
+OK
+>PRINT A/100
+     1
+
+OK
+>INPUT B
+B:200
+
+OK
+>PRINT B
+   200
+
+OK
+>
+
+```
