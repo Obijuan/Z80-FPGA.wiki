@@ -149,5 +149,7 @@ He detectado los siguientes **problemas**:
 - [ ] Si entra en el modo bootloader porque se activa el DTR por la razón que sea, hay que hacer reset manual para salir. Solución: Implementar un timeout
 - [ ] El cargador python no tiene feedback de lo que está pasando. Solución: usar las otras líneas de control para codificar los estados de Reset ok (modo bootloader on) y carga finalizada
 
+Como primer paso para detectar el problema del reset voy a ver si es debido al cargador (que no baje la señal el tiempo suficiente o cualquier otra cosa). Es problema del software o del hardware?
+
 
 
