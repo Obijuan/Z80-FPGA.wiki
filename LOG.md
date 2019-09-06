@@ -277,5 +277,22 @@ https://www.autometer.de/unix4fun/z80pack/
 
 #### Yaze-ag
 
+Es bastante enrevesado... mejor pruebo otro de momento....
+
+#### z80pack
+
+He encontrado la versión en github:
+
+https://github.com/udo-munk/z80pack/releases
+
+Me la he bajado. se descomprime y me voy al directorio: z80pack-1.36/z80sim/srcsim  
+He renombrado makefile.linux ---> makefile y he ejecutado make. Ya tengo el ejecutable
+
+El problema de este simulador es que no funciona con el ensamblador de gnu. El que usan viene en el propio z80pack y también se llama z80asm. Lo he renombrado a Z80ASM
+
+Del simulador he encontardo poca informació. Pero lo más importante es que con el comando ? sale la ayuda. Con eso podría ir tirando...
+
+
+
 
 
