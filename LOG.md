@@ -264,3 +264,18 @@ He hecho una prueba rápida con el z80 versión verilog... con los mismos result
 
 3. Buscar programa de test para verificar que el z80 va bien...
 
+Empiezo por la opción 1. En este link hay varios enlaces para procesar:
+
+https://retrocomputing.stackexchange.com/questions/441/looking-for-a-z80-simulator-emulator-for-linux
+
+Empiezo por este:
+
+http://www.mathematik.uni-ulm.de/users/ag/yaze-ag/
+y luego seguiré por este:
+
+https://www.autometer.de/unix4fun/z80pack/
+
+#### Yaze-ag
+
+
+
