@@ -144,5 +144,5 @@ El proyecto ha avanzado mucho. Vamos por la release V1.3.0, que tiene una RAM/RO
 
 He detectado los siguientes problemas:
 
--[ ] ddddd
+[ ] ddddd
 
