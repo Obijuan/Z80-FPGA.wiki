@@ -174,6 +174,6 @@ Yo tengo 16KB. Mi mapa de memoria será el siguiente:
 
 Lo he cambiado en el código. Empieza ejecutando la rutina INIT. He hecho que se envíe por los LEDs el valor 0xFF para comprobar que llega hasta ahí.... OK! Se encienden los leds! El basic está cargado!! Ahora tengo que ver cómo hacerlo funcionar....
 
-
+Voy poco a poco. Al arrancar ya consigo que envíe el CRLF inicial :-)
 
 
