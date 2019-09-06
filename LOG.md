@@ -161,6 +161,18 @@ Voy a intentar poner en marcha el Tiny Basic que tiene jotego en su github: http
 
 Antes de modificar nada, vamos a analizarlo. Generamos el ejecutable con make. Aparecen dos ficheros: Basic.bin y Basic.lst. Analizando este último vemos que comienza en la dirección 0x0000 (claro) y termina en la 0x075C, es decir, que su **tamaño es MENOR a 2K**
 
+La disposición original es:
+
+* 0x0000 - 0x0800: ROM (2K)
+* 0x8000: Variables
+* 0x087FF: PILA (2K)
+
+Yo tengo 16KB. Mi mapa de memoria será el siguiente:
+* ROM: 0x0000 - 0x0800 (2K)
+* Variables: 0x0800
+* Pila: 0x1FFF
+
+
 
 
 
