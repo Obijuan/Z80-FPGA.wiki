@@ -155,6 +155,7 @@ No consigo reproducir el bug del reset. Ocurre tan aleatoriamente que es difíci
 
 Me he liado a programar... antes de abordar los bugs voy a probar otra cosa: a ejecutar un programa más complejo, para verificar que el Z80 está bien
 
+Voy a intentar poner en marcha el Tiny Basic que tiene jotego en su github: https://github.com/jotego/jtframe/tree/master/asm/z80
 
 
 
