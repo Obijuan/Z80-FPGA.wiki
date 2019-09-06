@@ -138,5 +138,11 @@ Voy a seguir avanzando. De momento la lectura de variables de memoria funciona (
 
 He hecho dos releases, la v1.0.0 y la v1.1.0. Ambas tienen los mismo elementos: 8KB ROM, 8KB RAM y un puerto de salida conectado a los LEDs. En la V1.0.0 se mantiene la estructura del proyecto Z0mb1e, pero en la V1.1.0 se han hecho cambios para que sea más fácil de entender: paso a lógica positiva, reorganización de los bloques, etc... Pero esencialmente son similares
 
+## Viernes, 6 de Septiembre de 2019
 
+El proyecto ha avanzado mucho. Vamos por la release V1.3.0, que tiene una RAM/ROM de 16KB (Direcciones 0x0000 - 0x4000), una uart mapeada, un puerto de salida, uno de entrada que permite leer el pulsador SW2 y lo más importante: carga del firmware a través de un bootloader hardware
+
+He detectado los siguientes problemas:
+
+-[ ] ddddd
 
