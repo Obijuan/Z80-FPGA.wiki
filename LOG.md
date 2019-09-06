@@ -193,3 +193,33 @@ OK
 
 ```
 
+Madre mía... ya me lee el teclado y el intérprete se está ejecutando!!! Puede escribir cosas y reacciona, aunque no tengo ni idea de qué escribir todavía!! :-)
+
+```
+Z80 TINY BASIC 2.0g
+PORTED BY DOUG GABBARD, 2017
+OK
+>test
+WHAT?
+
+OK
+>hello
+WHAT?
+
+OK
+>help
+WHAT?
+
+OK
+>HELP
+WHAT?
+
+OK
+>:-)
+WHAT?
+
+OK
+>
+
+```
+
