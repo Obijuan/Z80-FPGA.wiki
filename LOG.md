@@ -172,7 +172,7 @@ Yo tengo 16KB. Mi mapa de memoria será el siguiente:
 * Variables: 0x0800-0x0F00
 * Pila: 0x3FFF
 
-Lo he cambiado en el código. Lo ensamblo
+Lo he cambiado en el código. Empieza ejecutando la rutina INIT. He hecho que se envíe por los LEDs el valor 0xFF para comprobar que llega hasta ahí.... OK! Se encienden los leds! El basic está cargado!! Ahora tengo que ver cómo hacerlo funcionar....
 
 
 
