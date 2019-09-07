@@ -307,3 +307,44 @@ Este enlace nos lo pasó el usuario Martín Ribelotta en la lista de FPGAwars
 https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/U5c7-6gQAqQ/GHfuVFTLAAAJ
 
 Empiezo descargando el YAZE.zip
+
+Para hacer pruebas con el simulador. Compilamos con Z80ASM (Ojo! NO es el de GNU. Es el de Z80pack)
+
+```
+Z80ASM  test-1-1-sim.s
+z80sim -z
+#######  #####    ###            #####    ###   #     #
+     #  #     #  #   #          #     #    #    ##   ##
+    #   #     # #     #         #          #    # # # #
+   #     #####  #     #  #####   #####     #    #  #  #
+  #     #     # #     #               #    #    #     #
+ #      #     #  #   #          #     #    #    #     #
+#######  #####    ###            #####    ###   #     #
+
+Release 1.36, Copyright (C) 1987-2017 by Udo Munk
+
+CPU speed is unlimited
+>>> r test-1-1-sim.bin
+Loader statistics for file test-1-1-sim.bin:
+START : 0000
+END   : 000b
+LOADED: 000c
+
+>>> x
+
+PC   A  SZHPNC I  IFF BC   DE   HL   A'F' B'C' D'E' H'L' IX   IY   SP
+0000 58 110001 00 00  d77f f880 dae1 80ec 5e1f d5e4 01b8 7b12 3f17 d307
+>>> l
+0000 - LD	A,01
+0002 - CP	02
+0004 - JP	Z,0000
+0007 - LD	A,AA
+0009 - OUT	(40),A
+000b - HALT
+000c - LD	D,H
+000d - LD	D,D
+000e - LD	(HL),A
+000f - OUT	(4A),A
+>>>
+```
+
