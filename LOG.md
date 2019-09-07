@@ -347,4 +347,10 @@ PC   A  SZHPNC I  IFF BC   DE   HL   A'F' B'C' D'E' H'L' IX   IY   SP
 000f - OUT	(4A),A
 >>>
 ```
+¡Ya tengo los test preliminares del YAZE (prelim.s) pasados! El fichero prelim.s es para ensamblador con el make y cargarlo con el bootloader. Una vez pasados todos los test se deja un led moviéndose (rotación a la derecha)
+
+En el prelim-sim.s tengo el mismo código pero para hacer las simulaciones.
+
+Aunque son test preliminares... madre mía! se prueban cantidad de cosas!!! :-)
+
 
