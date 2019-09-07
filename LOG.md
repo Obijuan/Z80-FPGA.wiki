@@ -296,3 +296,14 @@ En este web he encontrado un poquito de información: http://wiki.joanillo.org/i
 
 Hay un tio que usa fuse-emulator (es para espectrum). Al fin y al cabo es un z80....
 
+## Sábado, 7 de Septiembre de 2019
+
+Voy a explorar la vía de los programas de prueba
+
+http://mdfs.net/Software/Z80/Exerciser/
+
+Este enlace nos lo pasó el usuario Martín Ribelotta en la lista de FPGAwars
+
+https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/U5c7-6gQAqQ/GHfuVFTLAAAJ
+
+Empiezo descargando el YAZE.zip
