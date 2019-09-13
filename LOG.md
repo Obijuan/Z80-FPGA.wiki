@@ -447,6 +447,16 @@ alu8rx:	db	0d7h		; flag mask
 		db	0a8h,07eh,06ch,0fah			; expected crc
 		tmsg	'cpd<r>'
 
+  * **Test 29**: Op-code trap at 0366: dd 25
+
+; <inc,dec> ixh (3072 cycles)
+incxh:	db	0d7h		; flag mask
+	tstr	<0ddh,024h>,0b838h,0316ch,0c6d4h,03e01h,08358h,015b4h,081h,0deh,04259h
+	tstr	<0,1>,0,0ff00h,0,0,0,0,0,0,0		; (512 cycles)
+	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
+	db	06fh,046h,036h,062h			; expected crc
+	tmsg	'<inc,dec> ixh'
+
 * Real: x/67
   * Test 12: Código 0x80
 ; cpi<r> (1) (6144 cycles)
@@ -466,3 +476,4 @@ daa:	db	0d7h		; flag mask
 	db	09bh,04bh,0a6h,075h			; expected crc
 	tmsg	'<daa,cpl,scf,ccf>'
 
+   * Test 29: Código 0x80
