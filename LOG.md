@@ -391,14 +391,14 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 30  | incxl  |**FAIL**| <inc,dec> ixl             | 3072   | OK       |
 | 31  | incyh  |**FAIL**| <inc,dec> iyh             | 3072   | OK       |
 | 32  | incyl  |**FAIL**| <inc,dec> iyl             | 3072   | OK       |
-| 33  | ld161  |  OK   |  |  |  |
-| 34  | ld162  |  OK   |  |  |  |
-| 35  | ld163  |  OK   |  |  |  |
-| 36  | ld164  |  OK   |  |  |  |
-| 37  | ld165  |  OK   |  |  |  |
-| 38  | ld166  |  OK   |  |  |  |
-| 39  | ld167  |  OK   |  |  |  |
-| 40  | ld168  |  OK   |  |  |  |
+| 33  | ld161  |  OK   | ld <bc,de>,(nnnn)          | 32     | OK       |
+| 34  | ld162  |  OK   | ld hl,(nnnn)               | 16     | OK       |
+| 35  | ld163  |  OK   | ld sp,(nnnn)               | 16     | OK       |
+| 36  | ld164  |  OK   | ld <ix,iy>,(nnnn)          | 32     | OK       |
+| 37  | ld165  |  OK   | ld (nnnn),<bc,de>          | 64     | OK       |
+| 38  | ld166  |  OK   | ld (nnnn),hl               | 16     | OK       |
+| 39  | ld167  |  OK   | ld (nnnn),sp               | 16     | OK       |
+| 40  | ld168  |  OK   | ld (nnnn),<ix,iy>          | 64     | OK       |
 | 41  | ld16im |  OK   |  |  |  |
 | 42  | ld16ix |  OK   |  |  |  |
 | 43  | ld8bd  |  OK   |  |  |  |
