@@ -366,10 +366,10 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 05  | alu8i  |  OK   | aluop a,nn                 | 28,672 |  OK      |
 | 06  | alu8r  |  OK   |aluop a,<b,c,d,e,h,l,(hl),a>| 753,664|  OK      |
 | 07  | alu8rx |**FAIL**|aluop a,<ixh,ixl,iyh,iyl>  | 376,832|  OK      |
-| 08  | alu8x  |  OK   |  |  |  |   
-| 09  | bitx   |  OK   |  |  |  |
-| 10  | bitz80 |  OK   |  |  |  |
-| 11  | cpd1   |**FAIL**|  |  |  |
+| 08  | alu8x  |  OK   | aluop a,(<ix,iy>+1)        | 229,376|  OK      |   
+| 09  | bitx   |  OK   | bit n,(<ix,iy>+1)          | 2048   |  OK      |
+| 10  | bitz80 |  OK   | bit n,<b,c,d,e,h,l,(hl),a> | 49,152 |  OK      |
+| 11  | cpd1   |**FAIL**| cpd<r>                    | 6144   | **FAIL** |
 | 12  | cpi1   |  OK   |  |  | **FAIL** |
 | 13  | daa    |  OK   |  |  | **FAIL** |
 | 14  | inca   |  OK   |  |  |  |
@@ -429,3 +429,11 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 
 * Simulación: 9/67
   * **Test 7**: Op-code trap at 036e: **dd 84**
+
+; aluop a,<ixh,ixl,iyh,iyl> (376,832 cycles)
+alu8rx:	db	0d7h		; flag mask
+	tstr	<0ddh,084h>,0d6f7h,0c76eh,0accfh,02847h,022ddh,0c035h,0c5h,038h,0234bh
+	tstr	<020h,039h>,0,0,0,0,0,0,0,-1,0		; (8,192 cycles)
+	tstr	0,0ffh,0,0,0,-1,-1,0d7h,0,0		; (46 cycles)
+	db	0a4h,002h,06dh,05ah			; expected crc
+	tmsg	'aluop a,<ixh,ixl,iyh,iyl>'
