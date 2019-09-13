@@ -371,7 +371,7 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 10  | bitz80 |  OK   | bit n,<b,c,d,e,h,l,(hl),a> | 49,152 |  OK      |
 | 11  | cpd1   |**FAIL**| cpd<r>                    | 6144   | **FAIL** |
 | 12  | cpi1   |  OK   |  cpi<r>                    | 6144   | **FAIL** |
-| 13  | daa    |  OK   |  <daa,cpl,scf,ccf>         | ---    | **FAIL** |
+| 13  | daa    |  OK   |  <daa,cpl,scf,ccf>         | 65,536 | **FAIL** |
 | 14  | inca   |  OK   |  |  |  |
 | 15  | incb   |  OK   |  |  |  |
 | 16  | incbc  |  OK   |  |  |  |
