@@ -363,9 +363,9 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 02  | add16  |  OK   | add hl,<bc,de,hl,sp>       | 19,456 |  OK      |
 | 03  | add16x |  OK   | add ix,<bc,de,ix,sp>       | 19,456 |  OK      |
 | 04  | add16y |  OK   | add iy,<bc,de,iy,sp>       | 19,456 |  OK      |
-| 05  | alu8i  |  OK   |  |  |  |
-| 06  | alu8r  |  OK   |  |  |  |
-| 07  | alu8rx |**FAIL**|  |  |  |
+| 05  | alu8i  |  OK   | aluop a,nn                 | 28,672 |  OK      |
+| 06  | alu8r  |  OK   |aluop a,<b,c,d,e,h,l,(hl),a>| 753,664|  OK      |
+| 07  | alu8rx |**FAIL**|aluop a,<ixh,ixl,iyh,iyl>  | 376,832|  OK      |
 | 08  | alu8x  |  OK   |  |  |  |   
 | 09  | bitx   |  OK   |  |  |  |
 | 10  | bitz80 |  OK   |  |  |  |
@@ -428,3 +428,4 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 67  | stabd  |  OK   |  |  |  |
 
 * Simulación: 9/67
+  * **Test 7**: Op-code trap at 036e: **dd 84**
