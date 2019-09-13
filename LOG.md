@@ -427,3 +427,4 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 66  | st8ix3 |  OK   |  |  |  |
 | 67  | stabd  |  OK   |  |  |  |
 
+* Simulación: 9/67
