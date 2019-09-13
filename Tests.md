@@ -85,7 +85,7 @@ Información por test
 
 Más detalles de los vectores de los test fallados:
 
-* **Test 7**: 
+* **Test 7** 
 ```
 ; aluop a,<ixh,ixl,iyh,iyl> (376,832 cycles)
 alu8rx:	db	0d7h		; flag mask
@@ -95,8 +95,7 @@ alu8rx:	db	0d7h		; flag mask
 	db	0a4h,002h,06dh,05ah			; expected crc
 	tmsg	'aluop a,<ixh,ixl,iyh,iyl>'
 ```
-* **Test 11**: 
-
+* **Test 11** 
 ```
 ; cpd<r> (1) (6144 cycles)
 	cpd1:	db	0d7h		; flag mask
@@ -105,82 +104,10 @@ alu8rx:	db	0d7h		; flag mask
 		tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
 		db	0a8h,07eh,06ch,0fah			; expected crc
 		tmsg	'cpd<r>'
-'''
+```
 
-  * **Test 29**: Op-code trap at 0366: dd 25
-
-; <inc,dec> ixh (3072 cycles)
-incxh:	db	0d7h		; flag mask
-	tstr	<0ddh,024h>,0b838h,0316ch,0c6d4h,03e01h,08358h,015b4h,081h,0deh,04259h
-	tstr	<0,1>,0,0ff00h,0,0,0,0,0,0,0		; (512 cycles)
-	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
-	db	06fh,046h,036h,062h			; expected crc
-	tmsg	'<inc,dec> ixh'
-
-  * **Test 30**: Op-code trap at 0366: dd 2d
-
-; <inc,dec> ixl (3072 cycles)
-incxl:	db	0d7h		; flag mask
-	tstr	<0ddh,02ch>,04d14h,07460h,076d4h,006e7h,032a2h,0213ch,0d6h,0d7h,099a5h
-	tstr	<0,1>,0,0ffh,0,0,0,0,0,0,0		; (512 cycles)
-	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
-	db	002h,07bh,0efh,02ch			; expected crc
-	tmsg	'<inc,dec> ixl'
-
-  * **Test 31**: Op-code trap at 0366: dd 25
-
-; <inc,dec> iyh (3072 cycles)
-incyh:	db	0d7h		; flag mask
-	tstr	<0ddh,024h>,02836h,09f6fh,09116h,061b9h,082cbh,0e219h,092h,073h,0a98ch
-	tstr	<0,1>,0ff00h,0,0,0,0,0,0,0,0		; (512 cycles)
-	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
-	db	02dh,096h,06ch,0f3h			; expected crc
-	tmsg	'<inc,dec> iyh'
-
-
-  * **Test 32**: Op-code trap at 0366: dd 2d
-
-; <inc,dec> iyl (3072 cycles)
-incyl:	db	0d7h		; flag mask
-	tstr	<0ddh,02ch>,0d7c6h,062d5h,0a09eh,07039h,03e7eh,09f12h,090h,0d9h,0220fh
-	tstr	<0,1>,0ffh,0,0,0,0,0,0,0,0		; (512 cycles)
-	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
-	db	0fbh,0cbh,0bah,095h			; expected crc
-	tmsg	'<inc,dec> iyl'
-
-  * **Test 49**: Op-code trap at 0370: dd 26
-; ld <ixh,ixl,iyh,iyl>,nn (32 cycles)
-ld8ixy:	db	0d7h		; flag mask
-	tstr	<0ddh,026h>,03c53h,04640h,0e179h,07711h,0c107h,01afah,081h,0adh,05d9bh
-	tstr	<020h,8>,0,0,0,0,0,0,0,0,0		; (4 cycles)
-	tstr	0,0,0,0,0,0,0,0,-1,0			; (8 cycles)
-	db	024h,0e8h,082h,08bh			; expected crc
-	tmsg	'ld <ixh,ixl,iyh,iyl>,nn'
-
-  * **Test 51**: Op-code trap at 036d: dd 40
-
-; ld <b,c,d,e,ixy,a>,<b,c,d,e,ixy,a> (6912 cycles)
-ld8rrx:	db	0d7h		; flag mask
-	tstr	<0ddh,040h>,0bcc5h,msbt,msbt,msbt,02fc2h,098c0h,083h,01fh,03bcdh
-	tstr	<020h,03fh>,0,0,0,0,0,0,0,0,0		; (128 cycles)
-	tstr	0,0ffh,0,0,0,-1,-1,0d7h,-1,0		; (54 cycles)
-	db	047h,08bh,0a3h,06bh			; expected crc
-	tmsg	'ld <bcdexya>,<bcdexya>'
-
-  * **Test 60**: Error de CRC. Código 80
-
-; shift/rotate (<ix,iy>+1) (416 cycles)
-rotxy:	db	0d7h		; flag mask
-	tstr	<0ddh,0cbh,1,6>,0ddafh,msbt-1,msbt-1,0ff3ch,0dbf6h,094f4h,082h,080h,061d9h
-	tstr	<020h,0,0,038h>,0,0,0,0,0,0,080h,0,0	; (32 cycles)
-	tstr	0,0ffh,0,0,0,0,0,057h,0,0		; (13 cycles)
-	db	071h,03ah,0cdh,081h			; expected crc
-	tmsg	'shf/rot (<ix,iy>+1)'
-
-
-* Real: 62/67 Test pasados. Falla en 5
-  * Test 11: Código 0x80
-  * Test 12: Código 0x80
+* Test 12 
+```
 ; cpi<r> (1) (6144 cycles)
 cpi1:	db	0d7h		; flag mask
 	tstr	<0edh,0a1h>,04d48h,0af4ah,0906bh,msbt,04e71h,1,093h,06ah,0907ch
@@ -188,8 +115,10 @@ cpi1:	db	0d7h		; flag mask
 	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
 	db	006h,0deh,0b3h,056h			; expected crc
 	tmsg	'cpi<r>'
+```
 
-  * Test 13: Código 0x80
+* Test 13
+```
 ; <daa,cpl,scf,ccf>
 daa:	db	0d7h		; flag mask
 	tstr	027h,02141h,009fah,01d60h,0a559h,08d5bh,09079h,004h,08eh,0299dh
@@ -197,6 +126,85 @@ daa:	db	0d7h		; flag mask
 	tstr	0,0,0,0,0,0,0,0,0,0			; (1 cycle)
 	db	09bh,04bh,0a6h,075h			; expected crc
 	tmsg	'<daa,cpl,scf,ccf>'
+```
 
-   * Test 29: Código 0x80
-   * Test 51: Código 0x80
+* **Test 29**
+
+```
+; <inc,dec> ixh (3072 cycles)
+incxh:	db	0d7h		; flag mask
+	tstr	<0ddh,024h>,0b838h,0316ch,0c6d4h,03e01h,08358h,015b4h,081h,0deh,04259h
+	tstr	<0,1>,0,0ff00h,0,0,0,0,0,0,0		; (512 cycles)
+	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
+	db	06fh,046h,036h,062h			; expected crc
+	tmsg	'<inc,dec> ixh'
+```
+
+* **Test 30**
+
+```
+; <inc,dec> ixl (3072 cycles)
+incxl:	db	0d7h		; flag mask
+	tstr	<0ddh,02ch>,04d14h,07460h,076d4h,006e7h,032a2h,0213ch,0d6h,0d7h,099a5h
+	tstr	<0,1>,0,0ffh,0,0,0,0,0,0,0		; (512 cycles)
+	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
+	db	002h,07bh,0efh,02ch			; expected crc
+	tmsg	'<inc,dec> ixl'
+```
+* **Test 31**
+
+```
+; <inc,dec> iyh (3072 cycles)
+incyh:	db	0d7h		; flag mask
+	tstr	<0ddh,024h>,02836h,09f6fh,09116h,061b9h,082cbh,0e219h,092h,073h,0a98ch
+	tstr	<0,1>,0ff00h,0,0,0,0,0,0,0,0		; (512 cycles)
+	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
+	db	02dh,096h,06ch,0f3h			; expected crc
+	tmsg	'<inc,dec> iyh'
+```
+
+* **Test 32**
+
+```
+; <inc,dec> iyl (3072 cycles)
+incyl:	db	0d7h		; flag mask
+	tstr	<0ddh,02ch>,0d7c6h,062d5h,0a09eh,07039h,03e7eh,09f12h,090h,0d9h,0220fh
+	tstr	<0,1>,0ffh,0,0,0,0,0,0,0,0		; (512 cycles)
+	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
+	db	0fbh,0cbh,0bah,095h			; expected crc
+	tmsg	'<inc,dec> iyl'
+```
+
+* **Test 49**: Op-code trap at 0370: dd 26
+
+```
+; ld <ixh,ixl,iyh,iyl>,nn (32 cycles)
+ld8ixy:	db	0d7h		; flag mask
+	tstr	<0ddh,026h>,03c53h,04640h,0e179h,07711h,0c107h,01afah,081h,0adh,05d9bh
+	tstr	<020h,8>,0,0,0,0,0,0,0,0,0		; (4 cycles)
+	tstr	0,0,0,0,0,0,0,0,-1,0			; (8 cycles)
+	db	024h,0e8h,082h,08bh			; expected crc
+	tmsg	'ld <ixh,ixl,iyh,iyl>,nn'
+```
+
+* **Test 51**: Op-code trap at 036d: dd 40
+```
+; ld <b,c,d,e,ixy,a>,<b,c,d,e,ixy,a> (6912 cycles)
+ld8rrx:	db	0d7h		; flag mask
+	tstr	<0ddh,040h>,0bcc5h,msbt,msbt,msbt,02fc2h,098c0h,083h,01fh,03bcdh
+	tstr	<020h,03fh>,0,0,0,0,0,0,0,0,0		; (128 cycles)
+	tstr	0,0ffh,0,0,0,-1,-1,0d7h,-1,0		; (54 cycles)
+	db	047h,08bh,0a3h,06bh			; expected crc
+	tmsg	'ld <bcdexya>,<bcdexya>'
+```
+
+* **Test 60**: Error de CRC. Código 80
+```
+; shift/rotate (<ix,iy>+1) (416 cycles)
+rotxy:	db	0d7h		; flag mask
+	tstr	<0ddh,0cbh,1,6>,0ddafh,msbt-1,msbt-1,0ff3ch,0dbf6h,094f4h,082h,080h,061d9h
+	tstr	<020h,0,0,038h>,0,0,0,0,0,0,080h,0,0	; (32 cycles)
+	tstr	0,0ffh,0,0,0,0,0,057h,0,0		; (13 cycles)
+	db	071h,03ah,0cdh,081h			; expected crc
+	tmsg	'shf/rot (<ix,iy>+1)'
+```
