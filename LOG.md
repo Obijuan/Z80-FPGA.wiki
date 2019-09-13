@@ -357,9 +357,11 @@ Aunque son test preliminares... madre mía! se prueban cantidad de cosas!!! :-)
 
 Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulador, otros sólo en el z80 real y algunos en ambos. Estos son los resultados preliminares:
 
-| Num | Nombre |  Simulación  |  Descripción               | Cyclos | Z80 Real |
-|-----|--------|--------------|----------------------------|--------|----------|
-| 01  | adc16  |  OK          | <adc,sbc> hl,<bc,de,hl,sp> | 38.912 |  OK      |
+| Num | Nombre |  Sim  |  Descripción               | Ciclos | Z80 Real |
+|-----|--------|-------|----------------------------|--------|----------|
+| 01  | adc16  |  OK   | <adc,sbc> hl,<bc,de,hl,sp> | 38.912 |  OK      |
+| 02  | add16  |  OK   | add hl,<bc,de,hl,sp>       | 19,456 |  OK      |
+|  |  |  |  |  |  |
     
 
 
