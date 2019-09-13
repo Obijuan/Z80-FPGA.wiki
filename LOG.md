@@ -437,3 +437,13 @@ alu8rx:	db	0d7h		; flag mask
 	tstr	0,0ffh,0,0,0,-1,-1,0d7h,0,0		; (46 cycles)
 	db	0a4h,002h,06dh,05ah			; expected crc
 	tmsg	'aluop a,<ixh,ixl,iyh,iyl>'
+
+  * **Test 11**: Error 0x80
+; cpd<r> (1) (6144 cycles)
+	cpd1:	db	0d7h		; flag mask
+		tstr	<0edh,0a9h>,0c7b6h,072b4h,018f6h,msbt+17,08dbdh,1,0c0h,030h,094a3h
+		tstr	<0,010h>,0,0,0,0,0,010,0,-1,0		; (1024 cycles)
+		tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
+		db	0a8h,07eh,06ch,0fah			; expected crc
+		tmsg	'cpd<r>'
+
