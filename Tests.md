@@ -85,7 +85,7 @@ Información por test
 
 Más detalles de los vectores de los test fallados:
 
-* **Test 7** 
+* **Test 7**: Op-code trap at 036e: **dd 84** 
 ```
 ; aluop a,<ixh,ixl,iyh,iyl> (376,832 cycles)
 alu8rx:	db	0d7h		; flag mask
@@ -128,7 +128,7 @@ daa:	db	0d7h		; flag mask
 	tmsg	'<daa,cpl,scf,ccf>'
 ```
 
-* **Test 29**
+* **Test 29**: Op-code trap at 0366: **dd 25**
 
 ```
 ; <inc,dec> ixh (3072 cycles)
@@ -140,7 +140,7 @@ incxh:	db	0d7h		; flag mask
 	tmsg	'<inc,dec> ixh'
 ```
 
-* **Test 30**
+* **Test 30**: Op-code trap at 0366: **dd 2d**
 
 ```
 ; <inc,dec> ixl (3072 cycles)
@@ -151,7 +151,7 @@ incxl:	db	0d7h		; flag mask
 	db	002h,07bh,0efh,02ch			; expected crc
 	tmsg	'<inc,dec> ixl'
 ```
-* **Test 31**
+* **Test 31**: Op-code trap at 0366: **dd 25**
 
 ```
 ; <inc,dec> iyh (3072 cycles)
@@ -163,7 +163,7 @@ incyh:	db	0d7h		; flag mask
 	tmsg	'<inc,dec> iyh'
 ```
 
-* **Test 32**
+* **Test 32**: Op-code trap at 0366: **dd 2d**
 
 ```
 ; <inc,dec> iyl (3072 cycles)
@@ -175,7 +175,7 @@ incyl:	db	0d7h		; flag mask
 	tmsg	'<inc,dec> iyl'
 ```
 
-* **Test 49**: Op-code trap at 0370: dd 26
+* **Test 49**: Op-code trap at 0370: **dd 26**
 
 ```
 ; ld <ixh,ixl,iyh,iyl>,nn (32 cycles)
@@ -187,7 +187,7 @@ ld8ixy:	db	0d7h		; flag mask
 	tmsg	'ld <ixh,ixl,iyh,iyl>,nn'
 ```
 
-* **Test 51**: Op-code trap at 036d: dd 40
+* **Test 51**: Op-code trap at 036d: **dd 40**
 ```
 ; ld <b,c,d,e,ixy,a>,<b,c,d,e,ixy,a> (6912 cycles)
 ld8rrx:	db	0d7h		; flag mask
