@@ -507,6 +507,16 @@ ld8rrx:	db	0d7h		; flag mask
 	db	047h,08bh,0a3h,06bh			; expected crc
 	tmsg	'ld <bcdexya>,<bcdexya>'
 
+  * **Test 60**: Error de CRC. Código 80
+
+; shift/rotate (<ix,iy>+1) (416 cycles)
+rotxy:	db	0d7h		; flag mask
+	tstr	<0ddh,0cbh,1,6>,0ddafh,msbt-1,msbt-1,0ff3ch,0dbf6h,094f4h,082h,080h,061d9h
+	tstr	<020h,0,0,038h>,0,0,0,0,0,0,080h,0,0	; (32 cycles)
+	tstr	0,0ffh,0,0,0,0,0,057h,0,0		; (13 cycles)
+	db	071h,03ah,0cdh,081h			; expected crc
+	tmsg	'shf/rot (<ix,iy>+1)'
+
 
 * Real: x/67
   * Test 12: Código 0x80
