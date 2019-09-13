@@ -399,15 +399,15 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 38  | ld166  |  OK   | ld (nnnn),hl               | 16     | OK       |
 | 39  | ld167  |  OK   | ld (nnnn),sp               | 16     | OK       |
 | 40  | ld168  |  OK   | ld (nnnn),<ix,iy>          | 64     | OK       |
-| 41  | ld16im |  OK   |  |  |  |
-| 42  | ld16ix |  OK   |  |  |  |
-| 43  | ld8bd  |  OK   |  |  |  |
-| 44  | ld8im  |  OK   |  |  |  |
-| 45  | ld8imx |  OK   |  |  |  |
-| 46  | ld8ix1 |  OK   |  |  |  |
-| 47  | ld8ix2 |  OK   |  |  |  |
-| 48  | ld8ix3 |  OK   |  |  |  |
-| 49  | ld8ixy |**FAIL**|  |  |  |
+| 41  | ld16im |  OK   | ld <bc,de,hl,sp>,nnnn      | 64     | OK       |
+| 42  | ld16ix |  OK   | ld <ix,iy>,nnnn            | 32     | OK       |
+| 43  | ld8bd  |  OK   | ld a,<(bc),(de)>           | 44     | OK       |
+| 44  | ld8im  |  OK   | ld <b,c,d,e,h,l,(hl),a>,nn | 64     | OK       |
+| 45  | ld8imx |  OK   | ld (<ix,iy>+1),nn          | 32     | OK       |
+| 46  | ld8ix1 |  OK   | ld <b,c,d,e>,(<ix,iy>+1)   | 512    | OK       |
+| 47  | ld8ix2 |  OK   | ld <h,l>,(<ix,iy>+1)       | 256    | OK       |
+| 48  | ld8ix3 |  OK   | ld a,(<ix,iy>+1)           | 128    | OK       |
+| 49  | ld8ixy |**FAIL**| ld <ixh,ixl,iyh,iyl>,nn   | 32     | OK       |
 | 50  | ld8rr  |  OK   |  |  |  |
 | 51  | ld8rrx |**FAIL**|  |  |  |
 | 52  | lda    |  OK   |  |  |  |
@@ -487,6 +487,16 @@ incyl:	db	0d7h		; flag mask
 	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
 	db	0fbh,0cbh,0bah,095h			; expected crc
 	tmsg	'<inc,dec> iyl'
+
+  * **Test 49**: Op-code trap at 0370: dd 26
+; ld <ixh,ixl,iyh,iyl>,nn (32 cycles)
+ld8ixy:	db	0d7h		; flag mask
+	tstr	<0ddh,026h>,03c53h,04640h,0e179h,07711h,0c107h,01afah,081h,0adh,05d9bh
+	tstr	<020h,8>,0,0,0,0,0,0,0,0,0		; (4 cycles)
+	tstr	0,0,0,0,0,0,0,0,-1,0			; (8 cycles)
+	db	024h,0e8h,082h,08bh			; expected crc
+	tmsg	'ld <ixh,ixl,iyh,iyl>,nn'
+
 
 * Real: x/67
   * Test 12: Código 0x80
