@@ -415,11 +415,11 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 54  | ldd2   |  OK   | ldd<r> (2)                 | 44     | OK |
 | 55  | ldi1   |  OK   | ldi<r> (1)                 | 44     | OK |
 | 56  | ldi2   |  OK   | ldi<r> (2)                 | 44     | OK |
-| 57  | neg    |  OK   |  |  |  |
-| 58  | rld    |  OK   |  |  |  |
-| 59  |rot8080 |  OK   |  |  |  |
-| 60  | rotxy  |**FAIL**|  |  |  |
-| 61  | rotz80 |  OK   |  |  |  |
+| 57  | neg    |  OK   | neg                        | 16,384 | OK |
+| 58  | rld    |  OK   | <rrd,rld>                  | 7168   | OK |
+| 59  |rot8080 |  OK   | <rlca,rrca,rla,rra>        | 6144   | OK |
+| 60  | rotxy  |**FAIL**| shf/rot (<ix,iy>+1)       | 416    | OK |
+| 61  | rotz80 |  OK   | shf/rot <b,c,d,e,h,l,(hl),a> | 6784 | OK |
 | 62  | srz80  |  OK   |  |  |  |
 | 63  | srzx   |  OK   |  |  |  |
 | 64  | st8ix1 |  OK   |  |  |  |
