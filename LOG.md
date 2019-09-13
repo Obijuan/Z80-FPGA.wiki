@@ -370,7 +370,7 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 09  | bitx   |  OK   | bit n,(<ix,iy>+1)          | 2048   |  OK      |
 | 10  | bitz80 |  OK   | bit n,<b,c,d,e,h,l,(hl),a> | 49,152 |  OK      |
 | 11  | cpd1   |**FAIL**| cpd<r>                    | 6144   | **FAIL** |
-| 12  | cpi1   |  OK   |  |  | **FAIL** |
+| 12  | cpi1   |  OK   |  cpi<r>                    | 6144   | **FAIL** |
 | 13  | daa    |  OK   |  |  | **FAIL** |
 | 14  | inca   |  OK   |  |  |  |
 | 15  | incb   |  OK   |  |  |  |
@@ -446,4 +446,14 @@ alu8rx:	db	0d7h		; flag mask
 		tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
 		db	0a8h,07eh,06ch,0fah			; expected crc
 		tmsg	'cpd<r>'
+
+* Real: x/67
+  * Test 12: Código 0x80
+; cpi<r> (1) (6144 cycles)
+cpi1:	db	0d7h		; flag mask
+	tstr	<0edh,0a1h>,04d48h,0af4ah,0906bh,msbt,04e71h,1,093h,06ah,0907ch
+	tstr	<0,010h>,0,0,0,0,0,010,0,-1,0		; (1024 cycles)
+	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
+	db	006h,0deh,0b3h,056h			; expected crc
+	tmsg	'cpi<r>'
 
