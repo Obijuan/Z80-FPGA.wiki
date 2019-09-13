@@ -408,7 +408,7 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 47  | ld8ix2 |  OK   | ld <h,l>,(<ix,iy>+1)       | 256    | OK       |
 | 48  | ld8ix3 |  OK   | ld a,(<ix,iy>+1)           | 128    | OK       |
 | 49  | ld8ixy |**FAIL**| ld <ixh,ixl,iyh,iyl>,nn   | 32     | OK       |
-| 50  | ld8rr  |  OK   |  |  |  |
+| 50  | ld8rr  |  OK   | ld <bcdehla>,<bcdehla>     | 3456   | OK       |
 | 51  | ld8rrx |**FAIL**|  |  |  |
 | 52  | lda    |  OK   |  |  |  |
 | 53  | ldd1   |  OK   |  |  |  |
