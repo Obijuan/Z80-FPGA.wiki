@@ -372,18 +372,18 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 11  | cpd1   |**FAIL**| cpd<r>                    | 6144   | **FAIL** |
 | 12  | cpi1   |  OK   |  cpi<r>                    | 6144   | **FAIL** |
 | 13  | daa    |  OK   |  <daa,cpl,scf,ccf>         | 65,536 | **FAIL** |
-| 14  | inca   |  OK   |  |  |  |
-| 15  | incb   |  OK   |  |  |  |
-| 16  | incbc  |  OK   |  |  |  |
-| 17  | incc   |  OK   |  |  |  |
-| 18  | incd   |  OK   |  |  |  |
-| 19  | incde  |  OK   |  |  |  |
-| 20  | ince   |  OK   |  |  |  |   
-| 21  | inch   |  OK   |  |  |  |
-| 22  | inchl  |  OK   |  |  |  |
-| 23  | incix  |  OK   |  |  |  |
-| 24  | inciy  |  OK   |  |  |  |
-| 25  | incl   |  OK   |  |  |  |
+| 14  | inca   |  OK   |  <inc,dec> a               | 3072   | OK       |
+| 15  | incb   |  OK   |  <inc,dec> b               | 3072   | OK       |
+| 16  | incbc  |  OK   |  <inc,dec> bc              | 1536   | OK       |
+| 17  | incc   |  OK   |  <inc,dec> c               | 3072   | OK       |
+| 18  | incd   |  OK   |  <inc,dec> d               | 3072   | OK       |
+| 19  | incde  |  OK   |  <inc,dec> de              | 1536   | OK       |
+| 20  | ince   |  OK   |  <inc,dec> e               | 3072   | OK       |   
+| 21  | inch   |  OK   |  <inc,dec> h               | 3072   | OK       |
+| 22  | inchl  |  OK   |  <inc,dec> hl              | 1536   | OK       |
+| 23  | incix  |  OK   |  <inc,dec> ix              | 1536   | OK       |
+| 24  | inciy  |  OK   |  <inc,dec> iy              | 1536   | OK       |
+| 25  | incl   |  OK   |  <inc,dec> l               | 3072   | OK       |
 | 26  | incm   |  OK   |  |  |  |
 | 27  | incsp  |  OK   |  |  |  |
 | 28  | incx   |  OK   |  |  |  |
