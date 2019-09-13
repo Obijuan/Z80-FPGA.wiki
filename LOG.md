@@ -353,4 +353,13 @@ En el prelim-sim.s tengo el mismo código pero para hacer las simulaciones.
 
 Aunque son test preliminares... madre mía! se prueban cantidad de cosas!!! :-)
 
+## Viernes, 13 de Septiembre de 2019
+
+Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulador, otros sólo en el z80 real y algunos en ambos. Estos son los resultados preliminares:
+
+| Num | Nombre |  Simulación  |  Descripción               | Cyclos | Z80 Real |
+|-----|--------|--------------|----------------------------|--------|----------|
+| 01  | adc16  |  OK          | <adc,sbc> hl,<bc,de,hl,sp> | 38.912 |  OK      |
+    
+
 
