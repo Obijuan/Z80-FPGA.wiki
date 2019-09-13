@@ -409,7 +409,7 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 48  | ld8ix3 |  OK   | ld a,(<ix,iy>+1)           | 128    | OK       |
 | 49  | ld8ixy |**FAIL**| ld <ixh,ixl,iyh,iyl>,nn   | 32     | OK       |
 | 50  | ld8rr  |  OK   | ld \<bcdehla\>,\<bcdehla\> | 3456   | OK       |
-| 51  | ld8rrx |**FAIL**|  |  |  |
+| 51  | ld8rrx |**FAIL**|ld \<bcdexya\>,\<bcdexya\> | 6912   | **FAIL** |
 | 52  | lda    |  OK   |  |  |  |
 | 53  | ldd1   |  OK   |  |  |  |
 | 54  | ldd2   |  OK   |  |  |  |
@@ -497,6 +497,16 @@ ld8ixy:	db	0d7h		; flag mask
 	db	024h,0e8h,082h,08bh			; expected crc
 	tmsg	'ld <ixh,ixl,iyh,iyl>,nn'
 
+  * **Test 51**: Op-code trap at 036d: dd 40
+
+; ld <b,c,d,e,ixy,a>,<b,c,d,e,ixy,a> (6912 cycles)
+ld8rrx:	db	0d7h		; flag mask
+	tstr	<0ddh,040h>,0bcc5h,msbt,msbt,msbt,02fc2h,098c0h,083h,01fh,03bcdh
+	tstr	<020h,03fh>,0,0,0,0,0,0,0,0,0		; (128 cycles)
+	tstr	0,0ffh,0,0,0,-1,-1,0d7h,-1,0		; (54 cycles)
+	db	047h,08bh,0a3h,06bh			; expected crc
+	tmsg	'ld <bcdexya>,<bcdexya>'
+
 
 * Real: x/67
   * Test 12: Código 0x80
@@ -518,3 +528,4 @@ daa:	db	0d7h		; flag mask
 	tmsg	'<daa,cpl,scf,ccf>'
 
    * Test 29: Código 0x80
+   * Test 51: Código 0x80
