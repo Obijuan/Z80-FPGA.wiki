@@ -384,10 +384,10 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 23  | incix  |  OK   |  <inc,dec> ix              | 1536   | OK       |
 | 24  | inciy  |  OK   |  <inc,dec> iy              | 1536   | OK       |
 | 25  | incl   |  OK   |  <inc,dec> l               | 3072   | OK       |
-| 26  | incm   |  OK   |  |  |  |
-| 27  | incsp  |  OK   |  |  |  |
-| 28  | incx   |  OK   |  |  |  |
-| 29  | incxh  |**FAIL**|  |  |  |
+| 26  | incm   |  OK   |  <inc,dec> (hl)            | 3072   | OK       |
+| 27  | incsp  |  OK   |  <inc,dec> sp              | 1536   | OK       |
+| 28  | incx   |  OK   |  <inc,dec> (<ix,iy>+1)     | 6144   | OK       |
+| 29  | incxh  |**FAIL**| <inc,dec> ixh             | 3072   | **FAIL** |
 | 30  | incxl  |**FAIL**  |  |  |  |
 | 31  | incyh  |**FAIL**  |  |  |  |
 | 32  | incyl  |**FAIL**  |  |  |  |
