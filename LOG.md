@@ -364,65 +364,66 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 03  | add16x |  OK   | add ix,<bc,de,ix,sp>       | 19,456 |  OK      |
 | 04  | add16y |  OK   | add iy,<bc,de,iy,sp>       | 19,456 |  OK      |
 | 05  | alu8i  |  OK   |  |  |  |
-| 06  | alu8r  |  |  |  |  |
-| 07  | alu8rx |  |  |  |  |
-| 08  | alu8x  |  |  |  |  |   
-| 09  | bitx   |  |  |  |  |
-| 10  | bitz80 |  |  |  |  |
-| 11  | cpd1   |  |  |  |  |
-| 12  | cpi1   |  |  |  |  |
-| 13  | daa    |  |  |  |  |
-| 14  | inca   |  |  |  |  |
-| 15  | incb   |  |  |  |  |
-| 16  | incbc  |  |  |  |  |
-| 17  | incc   |  |  |  |  |
-| 18  | incd   |  |  |  |  |
-| 19  | incde  |  |  |  |  |
-| 20  | ince   |  |  |  |  |   
-| 21  | inch   |  |  |  |  |
-| 22  | inchl  |  |  |  |  |
-| 23  | incix  |  |  |  |  |
-| 24  | inciy  |  |  |  |  |
-| 25  | incl   |  |  |  |  |
-| 26  | incm   |  |  |  |  |
-| 27  | incsp  |  |  |  |  |
-| 28  | incx   |  |  |  |  |
-| 29  | incxh  |  |  |  |  |
-| 30  | incxl  |  |  |  |  |
-| 31  | incyh  |  |  |  |  |
-| 32  | incyl  |  |  |  |  |
-| 33  | ld161  |  |  |  |  |
-| 34  | ld162 |  |  |  |  |
-| 35  | ld163 |  |  |  |  |
-| 36  | ld164 |  |  |  |  |
-| 37  | ld165 |  |  |  |  |
-| 38  | ld166 |  |  |  |  |
-| 39  | ld167 |  |  |  |  |
-| 40  | ld168 |  |  |  |  |
-| 41  | ld16im|  |  |  |  |
-| 42  | ld16ix|  |  |  |  |
-| 43  | ld8bd |  |  |  |  |
-| 44  | ld8im |  |  |  |  |
-| 45  | ld8imx|  |  |  |  |
-| 46  | ld8ix1|  |  |  |  |
-| 47  | ld8ix2|  |  |  |  |
-| 48  | ld8ixy|  |  |  |  |
-| 50  | ld8rr |  |  |  |  |
-| 51  | ld8rrx|  |  |  |  |
-| 52  | lda   |  |  |  |  |
-| 53  | ldd1  |  |  |  |  |
-| 54  | ldd2  |  |  |  |  |
-| 55  | ldi1  |  |  |  |  |
-| 56  | ldi2  |  |  |  |  |
-| 57  | neg   |  |  |  |  |
-| 58  | rld   |  |  |  |  |
-| 59  |rot8080|  |  |  |  |
-| 60  | rotxy |  |  |  |  |
-| 61  | rotz80|  |  |  |  |
-| 62  | srz80 |  |  |  |  |
-| 63  | srzx  |  |  |  |  |
-| 64  | st8ix1|  |  |  |  |
-| 65  | st8ix2|  |  |  |  |
-| 66  | st8ix3|  |  |  |  |
-| 67  | stabd |  |  |  |  |
+| 06  | alu8r  |  OK   |  |  |  |
+| 07  | alu8rx |**FAIL**|  |  |  |
+| 08  | alu8x  |  OK   |  |  |  |   
+| 09  | bitx   |  OK   |  |  |  |
+| 10  | bitz80 |  OK   |  |  |  |
+| 11  | cpd1   |**FAIL**|  |  |  |
+| 12  | cpi1   |  OK   |  |  | **FAIL** |
+| 13  | daa    |  OK   |  |  | **FAIL** |
+| 14  | inca   |  OK   |  |  |  |
+| 15  | incb   |  OK   |  |  |  |
+| 16  | incbc  |  OK   |  |  |  |
+| 17  | incc   |  OK   |  |  |  |
+| 18  | incd   |  OK   |  |  |  |
+| 19  | incde  |  OK   |  |  |  |
+| 20  | ince   |  OK   |  |  |  |   
+| 21  | inch   |  OK   |  |  |  |
+| 22  | inchl  |  OK   |  |  |  |
+| 23  | incix  |  OK   |  |  |  |
+| 24  | inciy  |  OK   |  |  |  |
+| 25  | incl   |  OK   |  |  |  |
+| 26  | incm   |  OK   |  |  |  |
+| 27  | incsp  |  OK   |  |  |  |
+| 28  | incx   |  OK   |  |  |  |
+| 29  | incxh  |**FAIL**|  |  |  |
+| 30  | incxl  |**FAIL**  |  |  |  |
+| 31  | incyh  |**FAIL**  |  |  |  |
+| 32  | incyl  |**FAIL**  |  |  |  |
+| 33  | ld161  |  OK   |  |  |  |
+| 34  | ld162  |  OK   |  |  |  |
+| 35  | ld163  |  OK   |  |  |  |
+| 36  | ld164  |  OK   |  |  |  |
+| 37  | ld165  |  OK   |  |  |  |
+| 38  | ld166  |  OK   |  |  |  |
+| 39  | ld167  |  OK   |  |  |  |
+| 40  | ld168  |  OK   |  |  |  |
+| 41  | ld16im |  OK   |  |  |  |
+| 42  | ld16ix |  OK   |  |  |  |
+| 43  | ld8bd  |  OK   |  |  |  |
+| 44  | ld8im  |  OK   |  |  |  |
+| 45  | ld8imx |  OK   |  |  |  |
+| 46  | ld8ix1 |  OK   |  |  |  |
+| 47  | ld8ix2 |  OK   |  |  |  |
+| 48  | ld8ix3 |  OK   |  |  |  |
+| 49  | ld8ixy |**FAIL**|  |  |  |
+| 50  | ld8rr  |  OK   |  |  |  |
+| 51  | ld8rrx |**FAIL**|  |  |  |
+| 52  | lda    |  OK   |  |  |  |
+| 53  | ldd1   |  OK   |  |  |  |
+| 54  | ldd2   |  OK   |  |  |  |
+| 55  | ldi1   |  OK   |  |  |  |
+| 56  | ldi2   |  OK   |  |  |  |
+| 57  | neg    |  OK   |  |  |  |
+| 58  | rld    |  OK   |  |  |  |
+| 59  |rot8080 |  OK   |  |  |  |
+| 60  | rotxy  |**FAIL**|  |  |  |
+| 61  | rotz80 |  OK   |  |  |  |
+| 62  | srz80  |  OK   |  |  |  |
+| 63  | srzx   |  OK   |  |  |  |
+| 64  | st8ix1 |  OK   |  |  |  |
+| 65  | st8ix2 |  OK   |  |  |  |
+| 66  | st8ix3 |  OK   |  |  |  |
+| 67  | stabd  |  OK   |  |  |  |
 
