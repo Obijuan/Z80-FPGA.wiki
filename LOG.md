@@ -389,8 +389,8 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 28  | incx   |  OK   |  <inc,dec> (<ix,iy>+1)     | 6144   | OK       |
 | 29  | incxh  |**FAIL**| <inc,dec> ixh             | 3072   | **FAIL** |
 | 30  | incxl  |**FAIL**| <inc,dec> ixl             | 3072   | OK       |
-| 31  | incyh  |**FAIL**|  |  |  |
-| 32  | incyl  |**FAIL**|  |  |  |
+| 31  | incyh  |**FAIL**| <inc,dec> iyh             | 3072   | OK       |
+| 32  | incyl  |**FAIL**| <inc,dec> iyl             | 3072   | OK       |
 | 33  | ld161  |  OK   |  |  |  |
 | 34  | ld162  |  OK   |  |  |  |
 | 35  | ld163  |  OK   |  |  |  |
@@ -466,6 +466,27 @@ incxl:	db	0d7h		; flag mask
 	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
 	db	002h,07bh,0efh,02ch			; expected crc
 	tmsg	'<inc,dec> ixl'
+
+  * **Test 31**: Op-code trap at 0366: dd 25
+
+; <inc,dec> iyh (3072 cycles)
+incyh:	db	0d7h		; flag mask
+	tstr	<0ddh,024h>,02836h,09f6fh,09116h,061b9h,082cbh,0e219h,092h,073h,0a98ch
+	tstr	<0,1>,0ff00h,0,0,0,0,0,0,0,0		; (512 cycles)
+	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
+	db	02dh,096h,06ch,0f3h			; expected crc
+	tmsg	'<inc,dec> iyh'
+
+
+  * **Test 32**: Op-code trap at 0366: dd 2d
+
+; <inc,dec> iyl (3072 cycles)
+incyl:	db	0d7h		; flag mask
+	tstr	<0ddh,02ch>,0d7c6h,062d5h,0a09eh,07039h,03e7eh,09f12h,090h,0d9h,0220fh
+	tstr	<0,1>,0ffh,0,0,0,0,0,0,0,0		; (512 cycles)
+	tstr	0,0,0,0,0,0,0,0d7h,0,0			; (6 cycles)
+	db	0fbh,0cbh,0bah,095h			; expected crc
+	tmsg	'<inc,dec> iyl'
 
 * Real: x/67
   * Test 12: Código 0x80
