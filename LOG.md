@@ -420,12 +420,12 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 59  |rot8080 |  OK   | <rlca,rrca,rla,rra>        | 6144   | OK |
 | 60  | rotxy  |**FAIL**| shf/rot (<ix,iy>+1)       | 416    | OK |
 | 61  | rotz80 |  OK   | shf/rot <b,c,d,e,h,l,(hl),a> | 6784 | OK |
-| 62  | srz80  |  OK   |  |  |  |
-| 63  | srzx   |  OK   |  |  |  |
-| 64  | st8ix1 |  OK   |  |  |  |
-| 65  | st8ix2 |  OK   |  |  |  |
-| 66  | st8ix3 |  OK   |  |  |  |
-| 67  | stabd  |  OK   |  |  |  |
+| 62  | srz80  |  OK   | <set,res> n,<bcdehl(hl)a>  | 7936   | OK |
+| 63  | srzx   |  OK   | <set,res> n,(<ix,iy>+1)    | 1792   | OK |
+| 64  | st8ix1 |  OK   | ld (<ix,iy>+1),<b,c,d,e>   | 1024   | OK |
+| 65  | st8ix2 |  OK   | ld (<ix,iy>+1),<h,l>       | 256    | OK |
+| 66  | st8ix3 |  OK   | ld (<ix,iy>+1),a           | 64     | OK |
+| 67  | stabd  |  OK   | ld (<ix,iy>+1),a           | 96     | OK |
 
 * Simulación: 9/67
   * **Test 7**: Op-code trap at 036e: **dd 84**
