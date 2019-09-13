@@ -410,11 +410,11 @@ Ya tengo todos los test migrados y probados. Algunos fallan sólo en el simulado
 | 49  | ld8ixy |**FAIL**| ld <ixh,ixl,iyh,iyl>,nn   | 32     | OK       |
 | 50  | ld8rr  |  OK   | ld \<bcdehla\>,\<bcdehla\> | 3456   | OK       |
 | 51  | ld8rrx |**FAIL**|ld \<bcdexya\>,\<bcdexya\> | 6912   | **FAIL** |
-| 52  | lda    |  OK   |  |  |  |
-| 53  | ldd1   |  OK   |  |  |  |
-| 54  | ldd2   |  OK   |  |  |  |
-| 55  | ldi1   |  OK   |  |  |  |
-| 56  | ldi2   |  OK   |  |  |  |
+| 52  | lda    |  OK   | ld a,(nnnn) / ld (nnnn),a  | 44     | OK |
+| 53  | ldd1   |  OK   | ldd<r> (1)                 | 44     | OK |
+| 54  | ldd2   |  OK   | ldd<r> (2)                 | 44     | OK |
+| 55  | ldi1   |  OK   | ldi<r> (1)                 | 44     | OK |
+| 56  | ldi2   |  OK   | ldi<r> (2)                 | 44     | OK |
 | 57  | neg    |  OK   |  |  |  |
 | 58  | rld    |  OK   |  |  |  |
 | 59  |rot8080 |  OK   |  |  |  |
@@ -518,7 +518,8 @@ rotxy:	db	0d7h		; flag mask
 	tmsg	'shf/rot (<ix,iy>+1)'
 
 
-* Real: x/67
+* Real: 62/67 Test pasados. Falla en 5
+  * Test 11: Código 0x80
   * Test 12: Código 0x80
 ; cpi<r> (1) (6144 cycles)
 cpi1:	db	0d7h		; flag mask
